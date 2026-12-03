@@ -164,6 +164,14 @@ export const HOME_FAQS: Faq[] = [
     a: "Estamos en Sierras Chicas, Córdoba, y trabajamos con clientes de toda Argentina.",
   },
   {
+    q: "¿Quién está detrás de SEN Software?",
+    a: "SEN Software fue fundada por Emiliano Cesaretti Gerez, fundador y desarrollador full stack, que lidera un equipo de ingenieros y desarrolladores en Sierras Chicas, Córdoba.",
+  },
+  {
+    q: "¿Tienen agentes de IA funcionando con clientes reales?",
+    a: "Sí. Desarrollamos los agentes de IA de Polar, un sistema de ventas con inteligencia artificial para WhatsApp, y los de Motobox Córdoba, donde el agente atiende las consultas junto con el sitio, el CRM y el marketing.",
+  },
+  {
     q: "¿Cómo empiezo?",
     a: "Con un diagnóstico sin compromiso: nos contás cómo vendés hoy, te mostramos dónde se pierden clientes y te proponemos una solución por etapas.",
   },

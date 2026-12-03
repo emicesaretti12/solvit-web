@@ -2,16 +2,27 @@
 
 > Equipo de ingeniería y desarrollo de software de Sierras Chicas, Córdoba, Argentina. Hace desarrollo web, software a medida (CRM, reservas, inventario), agentes de IA para WhatsApp e Instagram, proyectos de hardware e IoT y marketing digital para empresas que quieren vender más.
 
-Sitio: https://sensoftware.com.ar
+Sitio: https://www.sensoftware.com.ar
+Fundador: Emiliano Cesaretti Gerez, fundador y desarrollador full stack
 Contacto: inf.solvit@gmail.com · WhatsApp +54 9 351 352-2968
 
 ## Servicios
 
-- [Desarrollo web](https://sensoftware.com.ar/servicios/desarrollo-web): sitios institucionales, tiendas, catálogos y landings rápidos en el celular, con SEO local y medición.
-- [Software a medida](https://sensoftware.com.ar/servicios/software-a-medida): CRM, sistemas de reservas, inventario y paneles de gestión con usuarios por rol.
-- [Agentes de IA](https://sensoftware.com.ar/servicios/agentes-de-ia): atención automática por WhatsApp, Instagram y chat web, con calificación de consultas y derivación a ventas.
-- [Hardware e IoT](https://sensoftware.com.ar/servicios/hardware-iot): placas ESP32, sensores y pantallas conectados a un sistema, con telemetría y control a distancia.
-- [Marketing digital](https://sensoftware.com.ar/servicios/marketing-digital): contenido, manejo de redes y pauta en Meta y Google conectada al CRM.
+- [Desarrollo web](https://www.sensoftware.com.ar/servicios/desarrollo-web): sitios institucionales, tiendas, catálogos y landings rápidos en el celular, con SEO local y medición.
+- [Software a medida](https://www.sensoftware.com.ar/servicios/software-a-medida): CRM, sistemas de reservas, inventario y paneles de gestión con usuarios por rol.
+- [Agentes de IA](https://www.sensoftware.com.ar/servicios/agentes-de-ia): atención automática por WhatsApp, Instagram y chat web, con calificación de consultas y derivación a ventas.
+- [Hardware e IoT](https://www.sensoftware.com.ar/servicios/hardware-iot): placas ESP32, sensores y pantallas conectados a un sistema, con telemetría y control a distancia.
+- [Marketing digital](https://www.sensoftware.com.ar/servicios/marketing-digital): contenido, manejo de redes y pauta en Meta y Google conectada al CRM.
+
+## Casos con página propia
+
+- [Motobox Córdoba](https://www.sensoftware.com.ar/trabajos/motobox-cordoba): sitio de una concesionaria de motos conectado a su base de datos, con agentes de IA para atender las consultas y marketing digital en la misma solución.
+- [CRM de Motobox](https://www.sensoftware.com.ar/trabajos/motobox-crm): consultas con prioridad, vendedor y estado; agenda, inventario, ventas y usuarios por rol.
+- [Baterías Córdoba](https://www.sensoftware.com.ar/trabajos/baterias-cordoba): sitio prerenderizado con catálogo y 52 páginas de aterrizaje para búsquedas locales.
+- [CRM de BoxPoint](https://www.sensoftware.com.ar/trabajos/boxpoint-crm): sistema de gestión de un hotel y bar: reservas y check-in, carta y stock, eventos, clientes y socios.
+- [Cervecería automática](https://www.sensoftware.com.ar/trabajos/cerveceria-automatica): canilla de cerveza controlada por un ESP32, con pantalla animada y telemetría del barril.
+
+Agentes de IA en producción: Polar (sistema de ventas con IA para WhatsApp) y Motobox.
 
 ## Proyectos entregados
 
