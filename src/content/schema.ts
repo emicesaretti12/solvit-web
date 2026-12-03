@@ -4,7 +4,7 @@
 */
 import { CONTACT } from "./contact-info";
 import { SERVICES, type Faq, type Service } from "./services";
-import { SITE_COUNTRY, SITE_DESCRIPTION, SITE_LOCALITY, SITE_NAME, SITE_URL } from "./site";
+import { FOUNDER, SITE_COUNTRY, SITE_DESCRIPTION, SITE_LOCALITY, SITE_NAME, SITE_URL } from "./site";
 
 const ORG_ID = `${SITE_URL}/#organizacion`;
 
@@ -18,6 +18,7 @@ export const organizationSchema = {
   logo: `${SITE_URL}/icons/any-512`,
   image: `${SITE_URL}/opengraph-image`,
   description: SITE_DESCRIPTION,
+  founder: { "@type": "Person", name: FOUNDER.name, jobTitle: FOUNDER.role },
   email: CONTACT.email,
   telephone: CONTACT.tel.replace("tel:", ""),
   address: { "@type": "PostalAddress", addressLocality: SITE_LOCALITY, addressRegion: "Córdoba", addressCountry: SITE_COUNTRY },

@@ -26,7 +26,9 @@ export function generateStaticParams() {
 const SERVICE_OF: Record<Specialty, string> = {
   "Desarrollo web": "desarrollo-web",
   "Software a medida": "software-a-medida",
+  "Agentes de IA": "agentes-de-ia",
   "Hardware e IoT": "hardware-iot",
+  Marketing: "marketing-digital",
   SEO: "desarrollo-web",
 };
 

@@ -7,6 +7,7 @@
 */
 import type { CSSProperties } from "react";
 import { AppIcon, BRAND_TAGLINE } from "@/components/logo";
+import { FOUNDER } from "@/content/site";
 
 const MANIFESTO =
   "SEN es un equipo de ingenieros y desarrolladores. Software, hardware, IA y marketing con un mismo objetivo: que tu negocio crezca.";
@@ -63,6 +64,10 @@ export function About() {
                 <span className="block text-ink-muted">{BRAND_TAGLINE}</span>
               </p>
             </div>
+            <p className="border-t border-ink/15 pt-5 text-[17px] leading-snug lg:text-right">
+              <span className="block font-semibold text-ink">{FOUNDER.name}</span>
+              <span className="block text-ink-muted">{FOUNDER.role}</span>
+            </p>
             <a
               href="#contacto"
               className="pill inline-flex h-12 items-center rounded-full bg-ink px-7 text-[13px] font-semibold uppercase text-white"

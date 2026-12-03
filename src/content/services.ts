@@ -99,7 +99,7 @@ export const SERVICES: Service[] = [
     lead: "Atención al instante, a cualquier hora.",
     text: "Responden por WhatsApp, Instagram y tu web, resuelven dudas y le pasan a tu equipo a quien quiere comprar.",
     deliverables: ["WhatsApp", "Instagram", "Chat web", "Calificación de consultas"],
-    work: [],
+    work: ["polar", "motobox-cordoba"],
   },
   {
     key: "hardware",
@@ -143,7 +143,7 @@ export const SERVICES: Service[] = [
     lead: "Contenido, redes y pauta que traen clientes.",
     text: "Creamos el contenido, manejamos tus redes y pautamos en Meta y Google, conectado a tu CRM para saber qué campaña trae cada venta.",
     deliverables: ["Creación de contenido", "Community management", "Pauta en Meta y Google", "Atribución de ventas"],
-    work: [],
+    work: ["motobox-cordoba"],
   },
 ];
 

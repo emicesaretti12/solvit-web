@@ -7,3 +7,5 @@ export const SITE_DESCRIPTION =
   "Desarrollo web, software a medida (CRM, reservas), agentes de IA para WhatsApp, IoT y marketing digital en Sierras Chicas, Córdoba. Pedí tu diagnóstico.";
 export const SITE_LOCALITY = "Sierras Chicas";
 export const SITE_COUNTRY = "AR";
+/* Fundador, tal como figura en "Detrás de SEN" */
+export const FOUNDER = { name: "Emiliano Cesaretti Gerez", role: "Fundador y desarrollador full stack" } as const;

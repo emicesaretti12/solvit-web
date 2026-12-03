@@ -5,7 +5,7 @@
   cervecería usa una ilustración.
 */
 
-export type Specialty = "Desarrollo web" | "Software a medida" | "Hardware e IoT" | "SEO";
+export type Specialty = "Desarrollo web" | "Software a medida" | "Agentes de IA" | "Hardware e IoT" | "Marketing" | "SEO";
 
 export type Project = {
   slug: string;
@@ -33,9 +33,14 @@ export const PROJECTS: Project[] = [
     name: "Motobox Córdoba",
     sector: "Concesionaria de motos",
     kind: "Sitio web",
-    specialties: ["Desarrollo web"],
+    specialties: ["Desarrollo web", "Agentes de IA", "Marketing"],
     summary: "Sitio de una concesionaria de motos 0km con catálogo, usados y sorteo, conectado a su base de datos y con consulta directa por WhatsApp.",
-    highlights: ["Sitio público conectado a su base de datos", "Fotos del sitio administradas desde el CRM"],
+    highlights: [
+      "Sitio público conectado a su base de datos",
+      "Fotos del sitio administradas desde el CRM",
+      "Agentes de IA para atender las consultas",
+      "Marketing digital como parte de la misma solución",
+    ],
     url: "https://www.motoboxcordoba.com",
     featured: true,
     shot: true,
@@ -237,7 +242,7 @@ export const PROJECTS: Project[] = [
     name: "Polar",
     sector: "Software",
     kind: "Landing",
-    specialties: ["Desarrollo web"],
+    specialties: ["Desarrollo web", "Agentes de IA"],
     summary: "Landing de un sistema de ventas con inteligencia artificial para WhatsApp.",
     url: "https://polar-nu-eight.vercel.app",
     shot: true,
