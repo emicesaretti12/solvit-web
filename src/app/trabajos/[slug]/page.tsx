@@ -19,8 +19,6 @@ import { SITE_URL } from "@/content/site";
   pertenece, con enlace al sitio publicado si lo hay.
 */
 
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return CASE_PROJECTS.map((p) => ({ slug: p.slug }));
 }
