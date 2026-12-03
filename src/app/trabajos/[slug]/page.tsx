@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const project = bySlug(slug);
   if (!project) return {};
-  const title = `${project.name}: ${project.kind.toLowerCase()} | SEN Software`;
+  const title = `${project.name} · ${project.kind} | SEN Software`;
   const url = `/trabajos/${project.slug}`;
   return {
     title: { absolute: title },
