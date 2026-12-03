@@ -9,7 +9,7 @@ import { Finale } from "@/components/site/finale";
 import { Header } from "@/components/site/header";
 import { PageObservers } from "@/components/site/page-observers";
 import { SplitText } from "@/components/site/split-text";
-import { coverOf, PROJECTS } from "@/content/projects";
+import { caseHref, coverOf, hasCasePage, PROJECTS } from "@/content/projects";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/content/schema";
 import { serviceBySlug, SERVICES } from "@/content/services";
 
@@ -171,7 +171,11 @@ export function ServicePage({ slug }: { slug: string }) {
                 );
                 return (
                   <li key={project.slug} data-reveal className="rise rise-flat">
-                    {project.url ? (
+                    {hasCasePage(project) ? (
+                      <Link href={caseHref(project)} className="block">
+                        {body}
+                      </Link>
+                    ) : project.url ? (
                       <a href={project.url} target="_blank" rel="noreferrer" className="block">
                         {body}
                         <span className="sr-only"> (se abre en otra pestaña)</span>

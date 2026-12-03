@@ -1,5 +1,6 @@
 /* Datos del sitio para buscadores: dominio canónico, nombre y textos base */
-export const SITE_URL = "https://sensoftware.com.ar";
+/* El dominio sin www redirige (308) a www en Vercel: el canónico tiene que ser la versión con www */
+export const SITE_URL = "https://www.sensoftware.com.ar";
 export const SITE_NAME = "SEN Software";
 export const SITE_TITLE = "Desarrollo web y software a medida en Córdoba | SEN Software";
 export const SITE_DESCRIPTION =

@@ -10,7 +10,8 @@
 import { ArrowUpRight } from "@phosphor-icons/react";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { useRef, useState, type CSSProperties } from "react";
-import { coverOf, DELIVERED, PROJECTS, type Project } from "@/content/projects";
+import Link from "next/link";
+import { caseHref, coverOf, DELIVERED, hasCasePage, PROJECTS, type Project } from "@/content/projects";
 import { tap } from "@/lib/haptics";
 import { CountUp } from "./count-up";
 import { SplitText } from "./split-text";
@@ -66,7 +67,11 @@ function Cover({ project, index }: { project: Project; index: number }) {
 
   return (
     <li className="rise rise-flat" data-reveal style={{ "--delay": `${(index % 2) * 120}ms` } as CSSProperties}>
-      {project.url ? (
+      {hasCasePage(project) ? (
+        <Link href={caseHref(project)} className="group block">
+          {body}
+        </Link>
+      ) : project.url ? (
         <a href={project.url} target="_blank" rel="noreferrer" className="group block">
           {body}
           <span className="sr-only"> (se abre en otra pestaña)</span>

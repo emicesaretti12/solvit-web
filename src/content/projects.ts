@@ -274,4 +274,9 @@ export const DELIVERED = 15;
 /** Rubros distintos entre los proyectos publicados */
 export const SECTORS = new Set(PROJECTS.map((p) => p.sector)).size;
 
+/** Proyectos con página propia en /trabajos/<slug> (los que tienen lo que se hizo confirmado) */
+export const hasCasePage = (p: Project) => Boolean(p.highlights?.length);
+export const CASE_PROJECTS = PROJECTS.filter(hasCasePage);
+export const caseHref = (p: Project) => `/trabajos/${p.slug}`;
+
 export const coverOf = (p: Project) => `/projects/${p.slug}.${p.shot ? "webp" : "svg"}`;
